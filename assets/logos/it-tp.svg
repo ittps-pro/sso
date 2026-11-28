@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="144" viewBox="0 0 512 144" role="img" aria-label="IT TP">
+  <title>IT TP</title>
+  <defs>
+    <linearGradient id="terminal-gradient" gradientUnits="userSpaceOnUse" x1="22" y1="105" x2="155" y2="38">
+      <stop stop-color="#A58BFF"/><stop offset="1" stop-color="#FF8EC3"/>
+    </linearGradient>
+    <linearGradient id="tp-gradient" gradientUnits="userSpaceOnUse" x1="349" y1="72" x2="496" y2="72">
+      <stop stop-color="#A58BFF"/><stop offset="1" stop-color="#FF8EC3"/>
+    </linearGradient>
+  </defs>
+  <g id="terminal" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="21" y="21" width="144" height="102" rx="18" stroke="url(#terminal-gradient)" stroke-width="9"/>
+    <path d="m55 53 21 19-21 19" stroke="#F8F7FF" stroke-width="9"/>
+    <path d="M98 93h34" stroke="#80C8F7" stroke-width="9"/>
+  </g>
+  <g id="wordmark">
+    <g id="it" fill="#F8F7FF">
+      <path d="M216 32H235.2V112H216Z"/>
+      <path d="M243.379 32H312V47.593H287.314V112H268.114V47.593H243.379Z"/>
+    </g>
+    <g id="tp" fill="url(#tp-gradient)">
+      <path d="M347 32H421.043V47.593H394.407V112H373.69V47.593H347Z"/>
+      <path d="M429.867 32H464.252Q479.588 32 487.794 38.778Q496 45.557 496 58.095Q496 70.687 487.794 77.466Q479.588 84.244 464.252 84.244H450.584V112H429.867ZM450.584 46.95V69.294H462.046Q468.073 69.294 471.355 66.374Q474.637 63.453 474.637 58.095Q474.637 52.737 471.355 49.843Q468.073 46.95 462.046 46.95Z"/>
+    </g>
+  </g>
+</svg>
